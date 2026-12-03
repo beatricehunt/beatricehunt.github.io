@@ -154,12 +154,3 @@ image10.addEventListener("click",function() {
 
     image10.src = images[current10];
 });
-
-console.log(image1);
-console.log(image2);
-console.log(image3);
-console.log(image4);
-console.log(image5);
-console.log(image6);
-console.log(image7);
-console.log(image8);
