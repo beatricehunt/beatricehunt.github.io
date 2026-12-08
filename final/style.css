@@ -91,3 +91,19 @@ main {
     object-fit: contain;
     cursor: pointer;
 }
+
+.reset-button{
+    font: helvetica;
+    background-color:#84d2e3;
+    color: #5ea4b4;
+    border: #5ea4b4;
+    
+}
+
+.save-button{
+    font: helvetica;
+    background-color:#ffca92;
+    color: #eba55a;
+    border: #eba55a;
+    
+}
